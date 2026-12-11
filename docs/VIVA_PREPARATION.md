@@ -12,7 +12,7 @@
 7. **What is occupancy detection?** A binary classification task predicting `0` (Unoccupied) or `1` (Occupied) from sensor readings.
 8. **What is binary classification and supervised learning?** Supervised learning trains a model on labeled examples `(X, y)`. Binary classification predicts one of two discrete classes (`0` or `1`).
 9. **Why are timestamps and row IDs excluded from model inputs?** Using timestamps as features would cause the model to memorize office schedules (e.g., "9 AM = occupied") rather than learning physical sensor patterns.
-10. **How is `HumidityRatio` handled if a user omits it in Live Prediction?** The backend computes it using the ASHRAE Magnus-Tetens psychrometric formula from Temperature and Relative Humidity at 101.325 kPa.
+10. **How is `HumidityRatio` handled if a user omits it in Live Prediction?** `ml/model_service.py` computes it automatically using the ASHRAE Magnus-Tetens psychrometric formula from Temperature and Relative Humidity at 101.325 kPa.
 
 ### 3. Exploratory Data Analysis (FDS-CO3)
 11. **What is EDA?** Exploratory Data Analysis summarizes dataset dimensions, data types, missing values, distributions, time-series trends, and feature correlations before modeling.
@@ -47,7 +47,7 @@
 36. **Why was Logistic Regression selected for deployment?** Highest F1 on Test 1 (97.14%) and Test 2 (98.31%), >99.3% occupied recall, calibrated probabilities, and transparent coefficients.
 
 ### 6. System, Controller, Energy & Privacy (FDS-CO5)
-37. **How does the frontend communicate with the backend?** React sends JSON requests via `fetch` to FastAPI REST endpoints (`/api/predict`, `/api/agents/compare`, `/api/energy/calculate`, etc.).
+37. **How does the Streamlit UI communicate with the ML models?** `streamlit_app.py` imports `ml/model_service.py`, `ml/controller_service.py`, `ml/energy_service.py`, and `ml/analytics_service.py` directly in Python and caches the loaded `.joblib` pipelines with `@st.cache_resource`.
 38. **How does the Intelligent Appliance Controller prevent rapid switching?** It enforces a configurable 5-minute (300s) continuous vacancy delay before shutoff and a 5-minute minimum AC compressor restart interval.
 39. **What happens if a sensor sends invalid or missing data?** Validation rejects bad inputs with HTTP 422, and the controller enters a failsafe state that disables automatic shutdown.
 40. **How are energy savings calculated?** $\text{Energy (kWh)} = \text{Power (kW)} \times \text{Avoided Hours} \times \text{Rooms}$, and $\text{Cost} = \text{Energy} \times \text{Tariff}$. Mode 2 replays actual dataset timestamps while skipping gaps > 5 minutes.

@@ -6,12 +6,10 @@
 
 ---
 
-## First: Why Does the Streamlit UI Look Different From the React UI?
-We built **two frontends** on top of the **exact same ML brain**:
-1. **React + FastAPI Version (`frontend/` + `backend/`):** Runs locally as two separate servers (Node/Vite for React UI + Python/FastAPI for ML APIs).
-2. **Streamlit Version (`streamlit_app.py`):** Runs everything in **one pure Python process**, which is why it deploys directly on Streamlit Community Cloud (`https://m5ik3v4edzz278dcn3zkee.streamlit.app/`) with zero extra servers.
+## Architecture: Pure-Python Streamlit App
+SENSE runs as a **single-process Streamlit application** (`streamlit_app.py`), which deploys directly on Streamlit Community Cloud (`https://m5ik3v4edzz278dcn3zkee.streamlit.app/`) without needing any separate API server or Node.js frontend.
 
-**Important:** Both UIs call the exact same Python functions (`ml/` and `backend/app/services/`), use the exact same saved `.joblib` models, and produce the exact same predictions, controller decisions, and energy savings. Only the visual presentation framework (Streamlit widgets vs React/Tailwind) is different.
+`streamlit_app.py` calls our modular Python package (`ml/`) directly and caches the saved `.joblib` pipelines with `@st.cache_resource` for fast inference.
 
 ---
 
@@ -110,8 +108,8 @@ We trained and compared **3 ML classifiers** (+ 1 rule-based Reflex Agent):
   - `ml/preprocessing.py`: Loading, schema validation, quality checks, ASHRAE `HumidityRatio`, `StandardScaler`.
   - `ml/agents.py`: `SimpleReflexAgent` + 4-part `LearningAgent`.
   - `ml/train_and_evaluate.py`: `TimeSeriesSplit` tuning, training, scaling experiment, sensor ablation, threshold analysis, and saving `.joblib` pipelines.
-  - `backend/app/services/controller_service.py`: Deterministic state machine with **5-min vacancy delay**, **5-min AC compressor restart lock**, **manual override**, and **sensor-fault failsafe** (never turns off lights on bad sensor data).
-  - `backend/app/services/energy_service.py`:
+  - `ml/controller_service.py`: Deterministic state machine with **5-min vacancy delay**, **5-min AC compressor restart lock**, **manual override**, and **sensor-fault failsafe** (never turns off lights on bad sensor data).
+  - `ml/energy_service.py`:
     - *Mode 1 (Theoretical):* 10 rooms × 3.2 kW/room × 3 empty hrs/day = **96.0 kWh/day** (**₹960/day**, **₹24,960/month**, **₹2,99,520/year** at ₹10/kWh).
     - *Mode 2 (Dataset Replay on Test 2, 162.52 hrs):* **126.40 avoided hours/room** (**4,044.82 kWh / ₹40,448.18** across 10 rooms), with only **0.10 hrs** incorrect shutoff.
 

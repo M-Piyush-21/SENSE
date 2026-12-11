@@ -12,7 +12,7 @@
 - **Proxy & Camera-Free Note:** The original UCI dataset was collected in an office with ground-truth labels captured via timestamped photographs. SENSE uses it strictly as a proxy for classroom occupancy; our inference and proposed deployment are **100% camera-free**.
 
 ## 3. System Architecture
-`Environmental Sensor Readings` → `Data Ingestion & Schema Validation` → `ASHRAE HumidityRatio Derivation (if omitted)` → `StandardScaler (fit on training only)` → `ML Classification (LR / KNN / DT)` → `Intelligent Appliance Controller (5-min vacancy delay, AC restart lock, sensor failsafe)` → `Energy Savings Estimator` → `React + Recharts Dashboard`.
+`Environmental Sensor Readings` → `Data Ingestion & Schema Validation` → `ASHRAE HumidityRatio Derivation (if omitted)` → `StandardScaler (fit on training only)` → `ML Classification (LR / KNN / DT)` → `Intelligent Appliance Controller (5-min vacancy delay, AC restart lock, sensor failsafe)` → `Energy Savings Estimator` → `Streamlit Dashboard (streamlit_app.py)`.
 
 ## 4. Machine Learning & Generalisation Results
 
