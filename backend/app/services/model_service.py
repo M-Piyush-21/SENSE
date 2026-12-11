@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-import os
 from pathlib import Path
 from typing import Any
 
@@ -50,11 +49,7 @@ class ModelRegistry:
     def load(self) -> None:
         models_dir = self.artifacts_dir / "models"
         metrics_dir = self.artifacts_dir / "metrics"
-        feedback_file = (
-            Path("/tmp/sense_feedback/verified_feedback.jsonl")
-            if os.environ.get("VERCEL")
-            else self.artifacts_dir / "feedback" / "verified_feedback.jsonl"
-        )
+        feedback_file = self.artifacts_dir / "feedback" / "verified_feedback.jsonl"
 
         meta_path = metrics_dir / "model_metadata.json"
         if not meta_path.exists():

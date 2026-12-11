@@ -66,7 +66,6 @@ if charts_dir.exists():
 
 
 @app.get("/health")
-@app.get("/api/health")
 def health_check() -> dict[str, Any]:
     return {
         "status": "healthy" if registry.loaded else "initializing",

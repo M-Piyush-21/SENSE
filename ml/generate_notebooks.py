@@ -35,6 +35,7 @@ def _build_eda_notebook(out_path: Path) -> None:
             "from ml.config import TRAIN_FILE, TEST1_FILE, TEST2_FILE, FEATURE_COLUMNS, TARGET_COLUMN\n"
             "from ml.preprocessing import load_occupancy_dataset, inspect_dataset_quality\n"
             "from ml.eda import _select_representative_day, _shade_occupied_intervals\n\n"
+            "plt.switch_backend('module://matplotlib_inline.backend_inline')\n"
             "sns.set_theme(style='whitegrid')"
         ),
         nbf.v4.new_markdown_cell("## 1. Dataset Loading, Dimensions, and Data Quality"),
@@ -76,7 +77,11 @@ def _build_eda_notebook(out_path: Path) -> None:
             "axes[-1].set_ylabel('Occupancy')\n"
             "fig.suptitle(f'Sensor Profiles on {rep_day} (Shaded = Occupied)', y=1.01)\n"
             "fig.tight_layout()\n"
-            "plt.show()"
+            "plt.show()\n"
+            "from IPython.display import Image, display\n"
+            "from ml.config import CHARTS_DIR\n"
+            "for cname in ['eda_class_distribution.png', 'eda_representative_day_timeseries.png', 'eda_correlation_heatmap.png', 'eda_light_vs_co2_scatter.png', 'eda_hourly_occupancy.png']:\n"
+            "    display(Image(filename=str(CHARTS_DIR / cname)))"
         ),
         nbf.v4.new_markdown_cell("## 5. Correlation Analysis & Light vs CO2 Relationship"),
         nbf.v4.new_code_cell(
@@ -92,7 +97,11 @@ def _build_eda_notebook(out_path: Path) -> None:
             "axes[1].set_title('Light vs CO2 by Occupancy')\n"
             "axes[1].legend()\n"
             "fig.tight_layout()\n"
-            "plt.show()"
+            "plt.show()\n"
+            "from IPython.display import Image, display\n"
+            "from ml.config import CHARTS_DIR\n"
+            "for cname in ['eda_class_distribution.png', 'eda_representative_day_timeseries.png', 'eda_correlation_heatmap.png', 'eda_light_vs_co2_scatter.png', 'eda_hourly_occupancy.png']:\n"
+            "    display(Image(filename=str(CHARTS_DIR / cname)))"
         ),
         nbf.v4.new_markdown_cell(
             "## 6. Key EDA Findings\n\n"
@@ -152,10 +161,16 @@ def _build_model_notebook(out_path: Path) -> None:
             "        })\n"
             "display(pd.DataFrame(rows))"
         ),
-        nbf.v4.new_markdown_cell("## 3. Sensor Ablation & Classification Threshold Analysis"),
+        nbf.v4.new_markdown_cell("## 3. Sensor Ablation, Threshold Analysis & Visual Artifacts"),
         nbf.v4.new_code_cell(
             "display(pd.DataFrame(results['sensor_ablation']))\n"
             "display(pd.DataFrame(results['threshold_analysis']))"
+        ),
+        nbf.v4.new_code_cell(
+            "from IPython.display import Image, display\n"
+            "from ml.config import CHARTS_DIR\n"
+            "for chart_name in ['knn_scaling_comparison.png', 'eval_confusion_matrices.png', 'eval_roc_curves.png', 'eval_test1_vs_test2.png']:\n"
+            "    display(Image(filename=str(CHARTS_DIR / chart_name)))"
         ),
         nbf.v4.new_markdown_cell(
             "## 4. Model Selection Justification\n\n"
