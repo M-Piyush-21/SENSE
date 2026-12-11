@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --bg-app: light-dark(#f8f8f6, #111312);
+  --bg-surface: light-dark(#ffffff, #191c1a);
+  --bg-subtle: light-dark(#f1f2ee, #222623);
+  --border-subtle: light-dark(#e4e6e0, #2c312d);
+  --text-primary: light-dark(#171a18, #f2f4f2);
+  --text-secondary: light-dark(#565e59, #9ca59f);
+  --accent-sage: light-dark(#3b6650, #5c9476);
+  --accent-sage-soft: light-dark(#ebf2ee, #1d2d24);
+  --accent-sage-text: light-dark(#244233, #a6d4ba);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sense-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+}
+
+.sense-subtle {
+  background-color: var(--bg-subtle);
+}
+
+.sense-table-wrapper {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.sense-table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sense-table-wrapper th {
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+.sense-table-wrapper td {
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+

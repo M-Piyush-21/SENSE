@@ -1,0 +1,887 @@
+{
+  "attribution": {
+    "title": "Occupancy Detection",
+    "creator": "Luis Candanedo",
+    "year": "2016",
+    "repository": "UCI Machine Learning Repository",
+    "doi": "https://doi.org/10.24432/C5X01N",
+    "url": "https://archive.ics.uci.edu/dataset/357/occupancy+detection",
+    "license": "CC BY 4.0",
+    "citation": "Candanedo, L. (2016). Occupancy Detection. UCI Machine Learning Repository. https://doi.org/10.24432/C5X01N",
+    "environment_note": "Original dataset was collected in an office environment using environmental sensors with ground-truth labels derived from timestamped photographs. SENSE uses it strictly as a proxy for classroom occupancy detection; real classroom deployment requires site-specific validation. Proposed deployment is 100% camera-free."
+  },
+  "quality_reports": {
+    "train": {
+      "name": "train",
+      "rows": 8143,
+      "columns": [
+        "date",
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio",
+        "Occupancy"
+      ],
+      "missing_values": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "duplicate_sensor_rows": 867,
+      "duplicate_timestamps": 0,
+      "invalid_sensor_counts": {
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0
+      },
+      "is_chronological": true,
+      "start_time": "2015-02-04T17:51:00",
+      "end_time": "2015-02-10T09:33:00",
+      "occupancy_counts": {
+        "0": 6414,
+        "1": 1729
+      },
+      "occupancy_rate_pct": 21.23
+    },
+    "test1": {
+      "name": "test1",
+      "rows": 2665,
+      "columns": [
+        "date",
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio",
+        "Occupancy"
+      ],
+      "missing_values": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "duplicate_sensor_rows": 82,
+      "duplicate_timestamps": 0,
+      "invalid_sensor_counts": {
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0
+      },
+      "is_chronological": true,
+      "start_time": "2015-02-02T14:19:00",
+      "end_time": "2015-02-04T10:43:00",
+      "occupancy_counts": {
+        "0": 1693,
+        "1": 972
+      },
+      "occupancy_rate_pct": 36.47
+    },
+    "test2": {
+      "name": "test2",
+      "rows": 9752,
+      "columns": [
+        "date",
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio",
+        "Occupancy"
+      ],
+      "missing_values": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "duplicate_sensor_rows": 488,
+      "duplicate_timestamps": 0,
+      "invalid_sensor_counts": {
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0
+      },
+      "is_chronological": true,
+      "start_time": "2015-02-11T14:48:00",
+      "end_time": "2015-02-18T09:19:00",
+      "occupancy_counts": {
+        "0": 7703,
+        "1": 2049
+      },
+      "occupancy_rate_pct": 21.01
+    }
+  },
+  "descriptive_stats_train": {
+    "Temperature": {
+      "count": 8143.0,
+      "mean": 20.619084,
+      "std": 1.016916,
+      "min": 19.0,
+      "25%": 19.7,
+      "50%": 20.39,
+      "75%": 21.39,
+      "max": 23.18
+    },
+    "Humidity": {
+      "count": 8143.0,
+      "mean": 25.731507,
+      "std": 5.531211,
+      "min": 16.745,
+      "25%": 20.2,
+      "50%": 26.2225,
+      "75%": 30.533333,
+      "max": 39.1175
+    },
+    "Light": {
+      "count": 8143.0,
+      "mean": 119.519375,
+      "std": 194.755805,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 256.375,
+      "max": 1546.333333
+    },
+    "CO2": {
+      "count": 8143.0,
+      "mean": 606.546243,
+      "std": 314.320877,
+      "min": 412.75,
+      "25%": 439.0,
+      "50%": 453.5,
+      "75%": 638.833333,
+      "max": 2028.5
+    },
+    "HumidityRatio": {
+      "count": 8143.0,
+      "mean": 0.003863,
+      "std": 0.000852,
+      "min": 0.002674,
+      "25%": 0.003078,
+      "50%": 0.003801,
+      "75%": 0.004352,
+      "max": 0.006476
+    }
+  },
+  "class_comparison_train": {
+    "Temperature": {
+      "unoccupied": {
+        "mean": 20.334931,
+        "std": 0.909973,
+        "median": 20.2,
+        "min": 19.0,
+        "max": 23.1,
+        "q25": 19.5,
+        "q75": 20.89
+      },
+      "occupied": {
+        "mean": 21.673192,
+        "std": 0.622891,
+        "median": 21.7675,
+        "min": 19.5,
+        "max": 23.18,
+        "q25": 21.29,
+        "q75": 22.1
+      }
+    },
+    "Humidity": {
+      "unoccupied": {
+        "mean": 25.349685,
+        "std": 5.294887,
+        "median": 26.1875,
+        "min": 16.745,
+        "max": 37.69,
+        "q25": 19.5,
+        "q75": 30.0
+      },
+      "occupied": {
+        "mean": 27.147938,
+        "std": 6.128497,
+        "median": 26.4425,
+        "min": 18.6,
+        "max": 39.1175,
+        "q25": 21.236,
+        "q75": 32.975
+      }
+    },
+    "Light": {
+      "unoccupied": {
+        "mean": 27.776442,
+        "std": 89.598692,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1546.333333,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "occupied": {
+        "mean": 459.854347,
+        "std": 42.286862,
+        "median": 454.0,
+        "min": 31.0,
+        "max": 744.0,
+        "q25": 433.0,
+        "q75": 477.75
+      }
+    },
+    "CO2": {
+      "unoccupied": {
+        "mean": 490.320312,
+        "std": 152.919609,
+        "median": 446.0,
+        "min": 412.75,
+        "max": 1784.5,
+        "q25": 437.0,
+        "q75": 464.5
+      },
+      "occupied": {
+        "mean": 1037.704786,
+        "std": 377.603278,
+        "median": 944.0,
+        "min": 439.0,
+        "max": 2028.5,
+        "q25": 796.0,
+        "q75": 1131.25
+      }
+    },
+    "HumidityRatio": {
+      "unoccupied": {
+        "mean": 0.00373,
+        "std": 0.000753,
+        "median": 0.003779,
+        "min": 0.002674,
+        "max": 0.006218,
+        "q25": 0.003004,
+        "q75": 0.004274
+      },
+      "occupied": {
+        "mean": 0.004355,
+        "std": 0.001006,
+        "median": 0.004347,
+        "min": 0.002715,
+        "max": 0.006476,
+        "q25": 0.003419,
+        "q75": 0.005107
+      }
+    }
+  },
+  "representative_day": "2015-02-05",
+  "hourly_profiles": {
+    "train": [
+      {
+        "hour": 0,
+        "observations": 360.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 453.52
+      },
+      {
+        "hour": 1,
+        "observations": 366.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 448.07
+      },
+      {
+        "hour": 2,
+        "observations": 354.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 446.24
+      },
+      {
+        "hour": 3,
+        "observations": 360.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 445.38
+      },
+      {
+        "hour": 4,
+        "observations": 366.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 444.7
+      },
+      {
+        "hour": 5,
+        "observations": 354.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 444.34
+      },
+      {
+        "hour": 6,
+        "observations": 360.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 446.07
+      },
+      {
+        "hour": 7,
+        "observations": 366.0,
+        "occupied_count": 33.0,
+        "occupancy_rate_pct": 9.02,
+        "avg_light": 48.85,
+        "avg_co2": 453.32
+      },
+      {
+        "hour": 8,
+        "observations": 354.0,
+        "occupied_count": 149.0,
+        "occupancy_rate_pct": 42.09,
+        "avg_light": 189.98,
+        "avg_co2": 517.92
+      },
+      {
+        "hour": 9,
+        "observations": 334.0,
+        "occupied_count": 214.0,
+        "occupancy_rate_pct": 64.07,
+        "avg_light": 331.89,
+        "avg_co2": 681.54
+      },
+      {
+        "hour": 10,
+        "observations": 305.0,
+        "occupied_count": 179.0,
+        "occupancy_rate_pct": 58.69,
+        "avg_light": 339.97,
+        "avg_co2": 793.22
+      },
+      {
+        "hour": 11,
+        "observations": 295.0,
+        "occupied_count": 173.0,
+        "occupancy_rate_pct": 58.64,
+        "avg_light": 354.12,
+        "avg_co2": 843.35
+      },
+      {
+        "hour": 12,
+        "observations": 300.0,
+        "occupied_count": 159.0,
+        "occupancy_rate_pct": 53.0,
+        "avg_light": 392.59,
+        "avg_co2": 827.39
+      },
+      {
+        "hour": 13,
+        "observations": 305.0,
+        "occupied_count": 83.0,
+        "occupancy_rate_pct": 27.21,
+        "avg_light": 278.0,
+        "avg_co2": 722.67
+      },
+      {
+        "hour": 14,
+        "observations": 295.0,
+        "occupied_count": 166.0,
+        "occupancy_rate_pct": 56.27,
+        "avg_light": 339.41,
+        "avg_co2": 777.52
+      },
+      {
+        "hour": 15,
+        "observations": 300.0,
+        "occupied_count": 180.0,
+        "occupancy_rate_pct": 60.0,
+        "avg_light": 303.8,
+        "avg_co2": 919.89
+      },
+      {
+        "hour": 16,
+        "observations": 305.0,
+        "occupied_count": 183.0,
+        "occupancy_rate_pct": 60.0,
+        "avg_light": 277.17,
+        "avg_co2": 960.88
+      },
+      {
+        "hour": 17,
+        "observations": 304.0,
+        "occupied_count": 186.0,
+        "occupancy_rate_pct": 61.18,
+        "avg_light": 266.2,
+        "avg_co2": 918.62
+      },
+      {
+        "hour": 18,
+        "observations": 360.0,
+        "occupied_count": 24.0,
+        "occupancy_rate_pct": 6.67,
+        "avg_light": 27.26,
+        "avg_co2": 746.94
+      },
+      {
+        "hour": 19,
+        "observations": 366.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 607.46
+      },
+      {
+        "hour": 20,
+        "observations": 354.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 536.55
+      },
+      {
+        "hour": 21,
+        "observations": 360.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 497.51
+      },
+      {
+        "hour": 22,
+        "observations": 366.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 479.97
+      },
+      {
+        "hour": 23,
+        "observations": 354.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 460.57
+      }
+    ],
+    "test1": [
+      {
+        "hour": 0,
+        "observations": 120.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 495.86
+      },
+      {
+        "hour": 1,
+        "observations": 122.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 482.56
+      },
+      {
+        "hour": 2,
+        "observations": 118.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 467.42
+      },
+      {
+        "hour": 3,
+        "observations": 120.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 458.11
+      },
+      {
+        "hour": 4,
+        "observations": 122.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 452.22
+      },
+      {
+        "hour": 5,
+        "observations": 118.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 449.99
+      },
+      {
+        "hour": 6,
+        "observations": 120.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 449.64
+      },
+      {
+        "hour": 7,
+        "observations": 122.0,
+        "occupied_count": 39.0,
+        "occupancy_rate_pct": 31.97,
+        "avg_light": 160.01,
+        "avg_co2": 473.33
+      },
+      {
+        "hour": 8,
+        "observations": 118.0,
+        "occupied_count": 109.0,
+        "occupancy_rate_pct": 92.37,
+        "avg_light": 433.36,
+        "avg_co2": 667.3
+      },
+      {
+        "hour": 9,
+        "observations": 120.0,
+        "occupied_count": 116.0,
+        "occupancy_rate_pct": 96.67,
+        "avg_light": 551.23,
+        "avg_co2": 893.92
+      },
+      {
+        "hour": 10,
+        "observations": 105.0,
+        "occupied_count": 105.0,
+        "occupancy_rate_pct": 100.0,
+        "avg_light": 608.57,
+        "avg_co2": 1122.51
+      },
+      {
+        "hour": 11,
+        "observations": 59.0,
+        "occupied_count": 58.0,
+        "occupancy_rate_pct": 98.31,
+        "avg_light": 542.84,
+        "avg_co2": 1168.05
+      },
+      {
+        "hour": 12,
+        "observations": 60.0,
+        "occupied_count": 57.0,
+        "occupancy_rate_pct": 95.0,
+        "avg_light": 620.32,
+        "avg_co2": 1039.71
+      },
+      {
+        "hour": 13,
+        "observations": 61.0,
+        "occupied_count": 33.0,
+        "occupancy_rate_pct": 54.1,
+        "avg_light": 451.41,
+        "avg_co2": 932.63
+      },
+      {
+        "hour": 14,
+        "observations": 100.0,
+        "occupied_count": 100.0,
+        "occupancy_rate_pct": 100.0,
+        "avg_light": 507.82,
+        "avg_co2": 991.09
+      },
+      {
+        "hour": 15,
+        "observations": 120.0,
+        "occupied_count": 120.0,
+        "occupancy_rate_pct": 100.0,
+        "avg_light": 459.3,
+        "avg_co2": 1205.25
+      },
+      {
+        "hour": 16,
+        "observations": 122.0,
+        "occupied_count": 122.0,
+        "occupancy_rate_pct": 100.0,
+        "avg_light": 439.39,
+        "avg_co2": 1177.62
+      },
+      {
+        "hour": 17,
+        "observations": 118.0,
+        "occupied_count": 95.0,
+        "occupancy_rate_pct": 80.51,
+        "avg_light": 428.15,
+        "avg_co2": 1075.22
+      },
+      {
+        "hour": 18,
+        "observations": 120.0,
+        "occupied_count": 18.0,
+        "occupancy_rate_pct": 15.0,
+        "avg_light": 61.99,
+        "avg_co2": 914.14
+      },
+      {
+        "hour": 19,
+        "observations": 122.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 717.05
+      },
+      {
+        "hour": 20,
+        "observations": 118.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 610.03
+      },
+      {
+        "hour": 21,
+        "observations": 120.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 551.65
+      },
+      {
+        "hour": 22,
+        "observations": 122.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 520.11
+      },
+      {
+        "hour": 23,
+        "observations": 118.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 504.95
+      }
+    ],
+    "test2": [
+      {
+        "hour": 0,
+        "observations": 420.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 695.18
+      },
+      {
+        "hour": 1,
+        "observations": 427.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 734.92
+      },
+      {
+        "hour": 2,
+        "observations": 413.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 714.56
+      },
+      {
+        "hour": 3,
+        "observations": 420.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 736.13
+      },
+      {
+        "hour": 4,
+        "observations": 427.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 746.4
+      },
+      {
+        "hour": 5,
+        "observations": 413.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 752.65
+      },
+      {
+        "hour": 6,
+        "observations": 420.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 757.05
+      },
+      {
+        "hour": 7,
+        "observations": 427.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.1,
+        "avg_co2": 768.71
+      },
+      {
+        "hour": 8,
+        "observations": 413.0,
+        "occupied_count": 57.0,
+        "occupancy_rate_pct": 13.8,
+        "avg_light": 84.08,
+        "avg_co2": 787.56
+      },
+      {
+        "hour": 9,
+        "observations": 380.0,
+        "occupied_count": 248.0,
+        "occupancy_rate_pct": 65.26,
+        "avg_light": 377.1,
+        "avg_co2": 813.89
+      },
+      {
+        "hour": 10,
+        "observations": 366.0,
+        "occupied_count": 217.0,
+        "occupancy_rate_pct": 59.29,
+        "avg_light": 409.68,
+        "avg_co2": 758.69
+      },
+      {
+        "hour": 11,
+        "observations": 354.0,
+        "occupied_count": 174.0,
+        "occupancy_rate_pct": 49.15,
+        "avg_light": 391.39,
+        "avg_co2": 791.28
+      },
+      {
+        "hour": 12,
+        "observations": 360.0,
+        "occupied_count": 193.0,
+        "occupancy_rate_pct": 53.61,
+        "avg_light": 395.19,
+        "avg_co2": 777.2
+      },
+      {
+        "hour": 13,
+        "observations": 366.0,
+        "occupied_count": 118.0,
+        "occupancy_rate_pct": 32.24,
+        "avg_light": 262.76,
+        "avg_co2": 741.12
+      },
+      {
+        "hour": 14,
+        "observations": 366.0,
+        "occupied_count": 190.0,
+        "occupancy_rate_pct": 51.91,
+        "avg_light": 288.49,
+        "avg_co2": 766.49
+      },
+      {
+        "hour": 15,
+        "observations": 420.0,
+        "occupied_count": 237.0,
+        "occupancy_rate_pct": 56.43,
+        "avg_light": 281.98,
+        "avg_co2": 792.46
+      },
+      {
+        "hour": 16,
+        "observations": 427.0,
+        "occupied_count": 295.0,
+        "occupancy_rate_pct": 69.09,
+        "avg_light": 310.77,
+        "avg_co2": 790.88
+      },
+      {
+        "hour": 17,
+        "observations": 413.0,
+        "occupied_count": 278.0,
+        "occupancy_rate_pct": 67.31,
+        "avg_light": 293.35,
+        "avg_co2": 819.1
+      },
+      {
+        "hour": 18,
+        "observations": 420.0,
+        "occupied_count": 42.0,
+        "occupancy_rate_pct": 10.0,
+        "avg_light": 41.16,
+        "avg_co2": 774.33
+      },
+      {
+        "hour": 19,
+        "observations": 427.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 724.94
+      },
+      {
+        "hour": 20,
+        "observations": 413.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 719.02
+      },
+      {
+        "hour": 21,
+        "observations": 420.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 730.04
+      },
+      {
+        "hour": 22,
+        "observations": 427.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 722.25
+      },
+      {
+        "hour": 23,
+        "observations": 413.0,
+        "occupied_count": 0.0,
+        "occupancy_rate_pct": 0.0,
+        "avg_light": 0.0,
+        "avg_co2": 678.3
+      }
+    ]
+  },
+  "findings": [
+    "Light intensity has the strongest linear correlation with occupancy (r = 0.907), with occupied median 454.0 lux vs unoccupied median 0.0 lux.",
+    "CO2 concentration is the second strongest indicator (r = 0.712), rising from an unoccupied mean of 490.3 ppm to an occupied mean of 1037.7 ppm due to human respiration.",
+    "Temperature shows moderate positive correlation (r = 0.538), while Humidity (r = 0.133) and HumidityRatio (r = 0.300) exhibit weaker standalone separation.",
+    "The training set is class-imbalanced: 6,414 unoccupied (78.77%) vs 1,729 occupied (21.23%).",
+    "No missing values or invalid sensor readings were detected across any of the three dataset files."
+  ],
+  "generated_charts": [
+    "eda_class_distribution.png",
+    "eda_representative_day_timeseries.png",
+    "eda_correlation_heatmap.png",
+    "eda_feature_histograms.png",
+    "eda_boxplots_by_occupancy.png",
+    "eda_light_vs_co2_scatter.png",
+    "eda_hourly_occupancy.png"
+  ]
+}

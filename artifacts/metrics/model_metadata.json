@@ -1,0 +1,202 @@
+{
+  "selected_deployment_model": "logistic_regression",
+  "feature_columns": [
+    "Temperature",
+    "Humidity",
+    "Light",
+    "CO2",
+    "HumidityRatio"
+  ],
+  "training_bounds": {
+    "Temperature": {
+      "min": 19.0,
+      "max": 23.18,
+      "mean": 20.61908364034549,
+      "std": 1.0168539980465574,
+      "p01": 19.2,
+      "p99": 23.0
+    },
+    "Humidity": {
+      "min": 16.745,
+      "max": 39.1175,
+      "mean": 25.731507286421873,
+      "std": 5.5308713593497485,
+      "p01": 17.1855,
+      "p99": 38.6175
+    },
+    "Light": {
+      "min": 0.0,
+      "max": 1546.33333333333,
+      "mean": 119.5193745138974,
+      "std": 194.74384595148763,
+      "p01": 0.0,
+      "p99": 545.645
+    },
+    "CO2": {
+      "min": 412.75,
+      "max": 2028.5,
+      "mean": 606.5462431945639,
+      "std": 314.30157622237306,
+      "p01": 421.0,
+      "p99": 1950.75
+    },
+    "HumidityRatio": {
+      "min": 0.002674126913904,
+      "max": 0.0064760132367102,
+      "mean": 0.003862506678320315,
+      "std": 0.0008522789623220724,
+      "p01": 0.0026962878914887,
+      "p99": 0.006372785577128799
+    }
+  },
+  "hyperparameters": {
+    "logistic_regression": {
+      "C": 0.1,
+      "max_iter": 1000,
+      "scaler": "StandardScaler"
+    },
+    "knn_unscaled": {
+      "n_neighbors": 15,
+      "metric": "euclidean",
+      "scaler": null
+    },
+    "knn_scaled": {
+      "n_neighbors": 15,
+      "metric": "euclidean",
+      "scaler": "StandardScaler"
+    },
+    "decision_tree": {
+      "max_depth": 5,
+      "min_samples_leaf": 10,
+      "criterion": "gini"
+    }
+  },
+  "tuning_cv": {
+    "best_k": 15,
+    "knn_cv_curve": [
+      {
+        "k": 3,
+        "cv_f1": 0.6099
+      },
+      {
+        "k": 5,
+        "cv_f1": 0.6537
+      },
+      {
+        "k": 7,
+        "cv_f1": 0.6613
+      },
+      {
+        "k": 9,
+        "cv_f1": 0.6605
+      },
+      {
+        "k": 11,
+        "cv_f1": 0.6605
+      },
+      {
+        "k": 15,
+        "cv_f1": 0.6657
+      }
+    ],
+    "best_c": 0.1,
+    "lr_cv_curve": [
+      {
+        "C": 0.01,
+        "cv_f1": 0.7141
+      },
+      {
+        "C": 0.1,
+        "cv_f1": 0.7767
+      },
+      {
+        "C": 1.0,
+        "cv_f1": 0.6298
+      },
+      {
+        "C": 10.0,
+        "cv_f1": 0.611
+      }
+    ],
+    "best_dt_params": {
+      "max_depth": 5,
+      "min_samples_leaf": 10
+    },
+    "dt_cv_curve": [
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 5,
+        "cv_f1": 0.5595
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 10,
+        "cv_f1": 0.6986
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 20,
+        "cv_f1": 0.6982
+      },
+      {
+        "max_depth": 4,
+        "min_samples_leaf": 5,
+        "cv_f1": 0.5595
+      },
+      {
+        "max_depth": 4,
+        "min_samples_leaf": 10,
+        "cv_f1": 0.6986
+      },
+      {
+        "max_depth": 4,
+        "min_samples_leaf": 20,
+        "cv_f1": 0.6982
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "cv_f1": 0.5978
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "cv_f1": 0.706
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 20,
+        "cv_f1": 0.6982
+      },
+      {
+        "max_depth": 6,
+        "min_samples_leaf": 5,
+        "cv_f1": 0.5976
+      },
+      {
+        "max_depth": 6,
+        "min_samples_leaf": 10,
+        "cv_f1": 0.706
+      },
+      {
+        "max_depth": 6,
+        "min_samples_leaf": 20,
+        "cv_f1": 0.6982
+      }
+    ]
+  },
+  "dt_scaling_invariance": {
+    "unscaled_test1_accuracy": 0.7966,
+    "scaled_test1_accuracy": 0.7966,
+    "identical_predictions": true
+  },
+  "reflex_agent_thresholds": {
+    "light_lux": 350.0,
+    "co2_ppm": 750.0
+  },
+  "dataset_rows": {
+    "train": 8143,
+    "test1": 2665,
+    "test2": 9752
+  }
+}

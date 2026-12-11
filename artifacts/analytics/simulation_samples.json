@@ -1,0 +1,178 @@
+[
+  {
+    "id": "occupied_20150204_1751",
+    "source": "datatraining.txt",
+    "date": "2015-02-04T17:51:00",
+    "Temperature": 23.18,
+    "Humidity": 27.272,
+    "Light": 426.0,
+    "CO2": 721.25,
+    "HumidityRatio": 0.004793,
+    "actual_occupancy": 1
+  },
+  {
+    "id": "occupied_20150205_1050",
+    "source": "datatraining.txt",
+    "date": "2015-02-05T10:50:00",
+    "Temperature": 22.067,
+    "Humidity": 26.357,
+    "Light": 453.0,
+    "CO2": 1024.0,
+    "HumidityRatio": 0.004326,
+    "actual_occupancy": 1
+  },
+  {
+    "id": "occupied_20150205_1529",
+    "source": "datatraining.txt",
+    "date": "2015-02-05T15:29:59",
+    "Temperature": 22.55,
+    "Humidity": 27.7,
+    "Light": 454.75,
+    "CO2": 1092.0,
+    "HumidityRatio": 0.004685,
+    "actual_occupancy": 1
+  },
+  {
+    "id": "occupied_20150206_0832",
+    "source": "datatraining.txt",
+    "date": "2015-02-06T08:32:59",
+    "Temperature": 20.89,
+    "Humidity": 19.723,
+    "Light": 433.0,
+    "CO2": 595.75,
+    "HumidityRatio": 0.003006,
+    "actual_occupancy": 1
+  },
+  {
+    "id": "occupied_20150206_1157",
+    "source": "datatraining.txt",
+    "date": "2015-02-06T11:57:00",
+    "Temperature": 21.7,
+    "Humidity": 20.427,
+    "Light": 484.0,
+    "CO2": 800.0,
+    "HumidityRatio": 0.003273,
+    "actual_occupancy": 1
+  },
+  {
+    "id": "occupied_20150206_1546",
+    "source": "datatraining.txt",
+    "date": "2015-02-06T15:46:00",
+    "Temperature": 22.1,
+    "Humidity": 20.963,
+    "Light": 479.0,
+    "CO2": 866.67,
+    "HumidityRatio": 0.003443,
+    "actual_occupancy": 1
+  },
+  {
+    "id": "occupied_20150209_0947",
+    "source": "datatraining.txt",
+    "date": "2015-02-09T09:47:00",
+    "Temperature": 20.5,
+    "Humidity": 31.245,
+    "Light": 440.0,
+    "CO2": 967.75,
+    "HumidityRatio": 0.004661,
+    "actual_occupancy": 1
+  },
+  {
+    "id": "occupied_20150209_1307",
+    "source": "datatraining.txt",
+    "date": "2015-02-09T13:07:00",
+    "Temperature": 21.5,
+    "Humidity": 33.29,
+    "Light": 471.0,
+    "CO2": 1255.33,
+    "HumidityRatio": 0.005286,
+    "actual_occupancy": 1
+  },
+  {
+    "id": "unoccupied_20150204_1807",
+    "source": "datatraining.txt",
+    "date": "2015-02-04T18:07:00",
+    "Temperature": 23.0,
+    "Humidity": 27.2,
+    "Light": 0.0,
+    "CO2": 681.5,
+    "HumidityRatio": 0.004728,
+    "actual_occupancy": 0
+  },
+  {
+    "id": "unoccupied_20150205_0226",
+    "source": "datatraining.txt",
+    "date": "2015-02-05T02:26:59",
+    "Temperature": 21.05,
+    "Humidity": 24.945,
+    "Light": 0.0,
+    "CO2": 440.0,
+    "HumidityRatio": 0.003844,
+    "actual_occupancy": 0
+  },
+  {
+    "id": "unoccupied_20150205_1946",
+    "source": "datatraining.txt",
+    "date": "2015-02-05T19:46:00",
+    "Temperature": 21.1,
+    "Humidity": 19.29,
+    "Light": 0.0,
+    "CO2": 503.5,
+    "HumidityRatio": 0.002978,
+    "actual_occupancy": 0
+  },
+  {
+    "id": "unoccupied_20150206_0406",
+    "source": "datatraining.txt",
+    "date": "2015-02-06T04:06:00",
+    "Temperature": 20.5,
+    "Humidity": 18.745,
+    "Light": 0.0,
+    "CO2": 434.0,
+    "HumidityRatio": 0.002788,
+    "actual_occupancy": 0
+  },
+  {
+    "id": "unoccupied_20150206_2212",
+    "source": "datatraining.txt",
+    "date": "2015-02-06T22:12:00",
+    "Temperature": 19.945,
+    "Humidity": 18.84,
+    "Light": 0.0,
+    "CO2": 436.5,
+    "HumidityRatio": 0.002707,
+    "actual_occupancy": 0
+  },
+  {
+    "id": "unoccupied_20150207_0632",
+    "source": "datatraining.txt",
+    "date": "2015-02-07T06:32:00",
+    "Temperature": 19.7,
+    "Humidity": 19.357,
+    "Light": 0.0,
+    "CO2": 445.0,
+    "HumidityRatio": 0.00274,
+    "actual_occupancy": 0
+  },
+  {
+    "id": "unoccupied_20150207_1451",
+    "source": "datatraining.txt",
+    "date": "2015-02-07T14:51:59",
+    "Temperature": 22.15,
+    "Humidity": 17.79,
+    "Light": 87.0,
+    "CO2": 438.5,
+    "HumidityRatio": 0.002928,
+    "actual_occupancy": 0
+  },
+  {
+    "id": "unoccupied_20150207_2312",
+    "source": "datatraining.txt",
+    "date": "2015-02-07T23:12:00",
+    "Temperature": 19.6,
+    "Humidity": 28.89,
+    "Light": 0.0,
+    "CO2": 439.0,
+    "HumidityRatio": 0.004072,
+    "actual_occupancy": 0
+  }
+]

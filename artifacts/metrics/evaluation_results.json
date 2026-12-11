@@ -1,0 +1,1217 @@
+{
+  "selected_deployment_model": "logistic_regression",
+  "test1": {
+    "logistic_regression": {
+      "accuracy": 0.9786,
+      "precision": 0.9472,
+      "recall": 0.9969,
+      "f1_score": 0.9714,
+      "specificity": 0.9681,
+      "fpr": 0.0319,
+      "fnr": 0.0031,
+      "roc_auc": 0.9921,
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0006,
+          0.0018,
+          0.003,
+          0.0035,
+          0.0047,
+          0.0059,
+          0.0071,
+          0.0083,
+          0.0112,
+          0.0118,
+          0.013,
+          0.0142,
+          0.0154,
+          0.0177,
+          0.0195,
+          0.0207,
+          0.0213,
+          0.0236,
+          0.0248,
+          0.0295,
+          0.0313,
+          0.0325,
+          0.0331,
+          0.1689,
+          0.2593,
+          0.2699,
+          0.2882,
+          0.2953,
+          0.3314,
+          0.339,
+          0.3881,
+          0.4022,
+          0.4194,
+          0.4353,
+          0.4507,
+          0.4578,
+          0.4643,
+          0.4873,
+          0.57,
+          0.5918,
+          0.619,
+          0.6273,
+          0.6379,
+          0.6474,
+          0.6586,
+          0.6923,
+          0.7029,
+          0.7171,
+          0.7507,
+          0.7815,
+          0.7885,
+          0.8039,
+          0.8246,
+          0.8588,
+          0.8736,
+          0.8848,
+          0.9309,
+          0.9711,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.1111,
+          0.1543,
+          0.1955,
+          0.2202,
+          0.2377,
+          0.5206,
+          0.6019,
+          0.6512,
+          0.7047,
+          0.7088,
+          0.9002,
+          0.9228,
+          0.927,
+          0.9434,
+          0.9537,
+          0.964,
+          0.9712,
+          0.9733,
+          0.9774,
+          0.9794,
+          0.9815,
+          0.9969,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "confusion_matrix": {
+        "tn": 1639,
+        "fp": 54,
+        "fn": 3,
+        "tp": 969
+      },
+      "train_time_ms": 4.61,
+      "predict_time_ms": 0.76,
+      "display_name": "Logistic Regression"
+    },
+    "knn_unscaled": {
+      "accuracy": 0.9696,
+      "precision": 0.9495,
+      "recall": 0.9681,
+      "f1_score": 0.9587,
+      "specificity": 0.9705,
+      "fpr": 0.0295,
+      "fnr": 0.0319,
+      "roc_auc": 0.9828,
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0224,
+          0.023,
+          0.0242,
+          0.026,
+          0.0272,
+          0.0284,
+          0.0289,
+          0.0295,
+          0.0301,
+          0.0301,
+          0.0307,
+          0.0325,
+          0.0337,
+          0.0354,
+          0.0449,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.6605,
+          0.714,
+          0.7942,
+          0.8508,
+          0.9043,
+          0.9249,
+          0.9414,
+          0.9681,
+          0.9774,
+          0.9887,
+          0.9887,
+          0.9979,
+          0.9979,
+          0.9979,
+          0.9979,
+          1.0
+        ]
+      },
+      "confusion_matrix": {
+        "tn": 1643,
+        "fp": 50,
+        "fn": 31,
+        "tp": 941
+      },
+      "train_time_ms": 2.12,
+      "predict_time_ms": 4.79,
+      "display_name": "KNN (Unscaled)"
+    },
+    "knn_scaled": {
+      "accuracy": 0.9381,
+      "precision": 0.9676,
+      "recall": 0.8591,
+      "f1_score": 0.9101,
+      "specificity": 0.9835,
+      "fpr": 0.0165,
+      "fnr": 0.1409,
+      "roc_auc": 0.9894,
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0118,
+          0.0118,
+          0.013,
+          0.0154,
+          0.0154,
+          0.0165,
+          0.0165,
+          0.0165,
+          0.0171,
+          0.0195,
+          0.0195,
+          0.0219,
+          0.0224,
+          0.0242,
+          0.0561,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.642,
+          0.6636,
+          0.7181,
+          0.7459,
+          0.7613,
+          0.7757,
+          0.8138,
+          0.8591,
+          0.8673,
+          0.9218,
+          0.9259,
+          0.9424,
+          0.9516,
+          0.9578,
+          1.0,
+          1.0
+        ]
+      },
+      "confusion_matrix": {
+        "tn": 1665,
+        "fp": 28,
+        "fn": 137,
+        "tp": 835
+      },
+      "train_time_ms": 2.8,
+      "predict_time_ms": 7.71,
+      "display_name": "KNN (Scaled)"
+    },
+    "decision_tree": {
+      "accuracy": 0.7966,
+      "precision": 0.9479,
+      "recall": 0.4681,
+      "f1_score": 0.6267,
+      "specificity": 0.9852,
+      "fpr": 0.0148,
+      "fnr": 0.5319,
+      "roc_auc": 0.9864,
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0024,
+          0.013,
+          0.0148,
+          0.0154,
+          0.0183,
+          0.0189,
+          0.0319,
+          0.0455,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.1091,
+          0.4558,
+          0.4681,
+          0.4702,
+          0.9424,
+          0.9444,
+          0.9444,
+          0.999,
+          1.0
+        ]
+      },
+      "confusion_matrix": {
+        "tn": 1668,
+        "fp": 25,
+        "fn": 517,
+        "tp": 455
+      },
+      "train_time_ms": 7.05,
+      "predict_time_ms": 0.34,
+      "display_name": "Decision Tree"
+    },
+    "simple_reflex_agent": {
+      "accuracy": 0.9227,
+      "precision": 0.8262,
+      "recall": 0.9979,
+      "f1_score": 0.904,
+      "specificity": 0.8795,
+      "fpr": 0.1205,
+      "fnr": 0.0021,
+      "roc_auc": null,
+      "roc_curve": null,
+      "confusion_matrix": {
+        "tn": 1489,
+        "fp": 204,
+        "fn": 2,
+        "tp": 970
+      },
+      "train_time_ms": 0.0,
+      "predict_time_ms": 23.18,
+      "display_name": "Simple Reflex Agent"
+    }
+  },
+  "test2": {
+    "logistic_regression": {
+      "accuracy": 0.9928,
+      "precision": 0.9732,
+      "recall": 0.9932,
+      "f1_score": 0.9831,
+      "specificity": 0.9927,
+      "fpr": 0.0073,
+      "fnr": 0.0068,
+      "roc_auc": 0.9957,
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0008,
+          0.0017,
+          0.0026,
+          0.0039,
+          0.0051,
+          0.0057,
+          0.0066,
+          0.0145,
+          0.0487,
+          0.0819,
+          0.0984,
+          0.1219,
+          0.1834,
+          0.1989,
+          0.2108,
+          0.2378,
+          0.2567,
+          0.2709,
+          0.2846,
+          0.3022,
+          0.3123,
+          0.3316,
+          0.3413,
+          0.3482,
+          0.356,
+          0.3726,
+          0.3806,
+          0.3924,
+          0.4191,
+          0.4455,
+          0.4828,
+          0.4889,
+          0.5169,
+          0.5328,
+          0.5481,
+          0.5561,
+          0.5641,
+          0.5729,
+          0.5852,
+          0.5935,
+          0.6039,
+          0.617,
+          0.6264,
+          0.6396,
+          0.6561,
+          0.6649,
+          0.6744,
+          0.6875,
+          0.6982,
+          0.7198,
+          0.7515,
+          0.7807,
+          0.8054,
+          0.8314,
+          0.8828,
+          0.9107,
+          0.94,
+          0.9788,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.3109,
+          0.4334,
+          0.5652,
+          0.5993,
+          0.6584,
+          0.8155,
+          0.9834,
+          0.9946,
+          0.9961,
+          0.9966,
+          0.9971,
+          0.9976,
+          0.9985,
+          0.9985,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.9995,
+          1.0
+        ]
+      },
+      "confusion_matrix": {
+        "tn": 7647,
+        "fp": 56,
+        "fn": 14,
+        "tp": 2035
+      },
+      "train_time_ms": 4.61,
+      "predict_time_ms": 0.44,
+      "display_name": "Logistic Regression"
+    },
+    "knn_unscaled": {
+      "accuracy": 0.9679,
+      "precision": 0.8732,
+      "recall": 0.9912,
+      "f1_score": 0.9285,
+      "specificity": 0.9617,
+      "fpr": 0.0383,
+      "fnr": 0.0088,
+      "roc_auc": 0.9828,
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0239,
+          0.0299,
+          0.0328,
+          0.0336,
+          0.0348,
+          0.0357,
+          0.0378,
+          0.0383,
+          0.0388,
+          0.0393,
+          0.0395,
+          0.0414,
+          0.0436,
+          0.0461,
+          0.0589,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.7848,
+          0.8292,
+          0.877,
+          0.9453,
+          0.9736,
+          0.9868,
+          0.9888,
+          0.9912,
+          0.9927,
+          0.9956,
+          0.9961,
+          0.9971,
+          0.9976,
+          0.9976,
+          0.998,
+          1.0
+        ]
+      },
+      "confusion_matrix": {
+        "tn": 7408,
+        "fp": 295,
+        "fn": 18,
+        "tp": 2031
+      },
+      "train_time_ms": 2.12,
+      "predict_time_ms": 15.23,
+      "display_name": "KNN (Unscaled)"
+    },
+    "knn_scaled": {
+      "accuracy": 0.9293,
+      "precision": 0.8263,
+      "recall": 0.8404,
+      "f1_score": 0.8333,
+      "specificity": 0.953,
+      "fpr": 0.047,
+      "fnr": 0.1596,
+      "roc_auc": 0.9719,
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0414,
+          0.0444,
+          0.0452,
+          0.0456,
+          0.0463,
+          0.0466,
+          0.047,
+          0.047,
+          0.0471,
+          0.0482,
+          0.0484,
+          0.0486,
+          0.0493,
+          0.05,
+          0.0647,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.7477,
+          0.7648,
+          0.8038,
+          0.8111,
+          0.8233,
+          0.8341,
+          0.8375,
+          0.8404,
+          0.8619,
+          0.9502,
+          0.9585,
+          0.98,
+          0.9858,
+          0.9927,
+          0.9985,
+          1.0
+        ]
+      },
+      "confusion_matrix": {
+        "tn": 7341,
+        "fp": 362,
+        "fn": 327,
+        "tp": 1722
+      },
+      "train_time_ms": 2.8,
+      "predict_time_ms": 38.02,
+      "display_name": "KNN (Scaled)"
+    },
+    "decision_tree": {
+      "accuracy": 0.9769,
+      "precision": 0.976,
+      "recall": 0.9126,
+      "f1_score": 0.9433,
+      "specificity": 0.994,
+      "fpr": 0.006,
+      "fnr": 0.0874,
+      "roc_auc": 0.9919,
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0016,
+          0.006,
+          0.0188,
+          0.0188,
+          0.0422,
+          0.0465,
+          0.0476,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.1537,
+          0.9126,
+          0.9146,
+          0.9258,
+          0.9258,
+          0.9268,
+          0.9971,
+          1.0
+        ]
+      },
+      "confusion_matrix": {
+        "tn": 7657,
+        "fp": 46,
+        "fn": 179,
+        "tp": 1870
+      },
+      "train_time_ms": 7.05,
+      "predict_time_ms": 0.45,
+      "display_name": "Decision Tree"
+    },
+    "simple_reflex_agent": {
+      "accuracy": 0.8073,
+      "precision": 0.5217,
+      "recall": 0.9971,
+      "f1_score": 0.685,
+      "specificity": 0.7568,
+      "fpr": 0.2432,
+      "fnr": 0.0029,
+      "roc_auc": null,
+      "roc_curve": null,
+      "confusion_matrix": {
+        "tn": 5830,
+        "fp": 1873,
+        "fn": 6,
+        "tp": 2043
+      },
+      "train_time_ms": 0.0,
+      "predict_time_ms": 85.22,
+      "display_name": "Simple Reflex Agent"
+    }
+  },
+  "generalisation_deltas_pp": {
+    "logistic_regression": {
+      "accuracy_diff_pp": 1.42,
+      "precision_diff_pp": 2.6,
+      "recall_diff_pp": -0.37,
+      "f1_diff_pp": 1.17
+    },
+    "knn_unscaled": {
+      "accuracy_diff_pp": -0.17,
+      "precision_diff_pp": -7.63,
+      "recall_diff_pp": 2.31,
+      "f1_diff_pp": -3.02
+    },
+    "knn_scaled": {
+      "accuracy_diff_pp": -0.88,
+      "precision_diff_pp": -14.13,
+      "recall_diff_pp": -1.87,
+      "f1_diff_pp": -7.68
+    },
+    "decision_tree": {
+      "accuracy_diff_pp": 18.03,
+      "precision_diff_pp": 2.81,
+      "recall_diff_pp": 44.45,
+      "f1_diff_pp": 31.66
+    },
+    "simple_reflex_agent": {
+      "accuracy_diff_pp": -11.54,
+      "precision_diff_pp": -30.45,
+      "recall_diff_pp": -0.08,
+      "f1_diff_pp": -21.9
+    }
+  },
+  "feature_importance": {
+    "logistic_regression_coefficients": [
+      {
+        "feature": "Temperature",
+        "coefficient": -0.8659,
+        "abs_coefficient": 0.8659,
+        "odds_ratio": 0.4207
+      },
+      {
+        "feature": "Humidity",
+        "coefficient": 0.0271,
+        "abs_coefficient": 0.0271,
+        "odds_ratio": 1.0274
+      },
+      {
+        "feature": "Light",
+        "coefficient": 3.3851,
+        "abs_coefficient": 3.3851,
+        "odds_ratio": 29.5219
+      },
+      {
+        "feature": "CO2",
+        "coefficient": 1.5365,
+        "abs_coefficient": 1.5365,
+        "odds_ratio": 4.6482
+      },
+      {
+        "feature": "HumidityRatio",
+        "coefficient": -0.1462,
+        "abs_coefficient": 0.1462,
+        "odds_ratio": 0.864
+      }
+    ],
+    "logistic_regression_intercept": -3.7316,
+    "decision_tree_importance": [
+      {
+        "feature": "Temperature",
+        "importance": 0.0137
+      },
+      {
+        "feature": "Humidity",
+        "importance": 0.0026
+      },
+      {
+        "feature": "Light",
+        "importance": 0.9573
+      },
+      {
+        "feature": "CO2",
+        "importance": 0.0185
+      },
+      {
+        "feature": "HumidityRatio",
+        "importance": 0.008
+      }
+    ],
+    "decision_tree_rules_text": "|--- Light <= 365.12\n|   |--- Humidity <= 37.48\n|   |   |--- Light <= 289.25\n|   |   |   |--- CO2 <= 844.75\n|   |   |   |   |--- class: 0\n|   |   |   |--- CO2 >  844.75\n|   |   |   |   |--- Light <= 29.83\n|   |   |   |   |   |--- class: 0\n|   |   |   |   |--- Light >  29.83\n|   |   |   |   |   |--- class: 0\n|   |   |--- Light >  289.25\n|   |   |   |--- Humidity <= 19.12\n|   |   |   |   |--- class: 0\n|   |   |   |--- Humidity >  19.12\n|   |   |   |   |--- class: 0\n|   |--- Humidity >  37.48\n|   |   |--- class: 0\n|--- Light >  365.12\n|   |--- CO2 <= 456.33\n|   |   |--- class: 0\n|   |--- CO2 >  456.33\n|   |   |--- Temperature <= 22.21\n|   |   |   |--- CO2 <= 493.33\n|   |   |   |   |--- HumidityRatio <= 0.00\n|   |   |   |   |   |--- class: 1\n|   |   |   |   |--- HumidityRatio >  0.00\n|   |   |   |   |   |--- class: 1\n|   |   |   |--- CO2 >  493.33\n|   |   |   |   |--- Humidity <= 19.40\n|   |   |   |   |   |--- class: 1\n|   |   |   |   |--- Humidity >  19.40\n|   |   |   |   |   |--- class: 1\n|   |   |--- Temperature >  22.21\n|   |   |   |--- CO2 <= 893.12\n|   |   |   |   |--- HumidityRatio <= 0.00\n|   |   |   |   |   |--- class: 0\n|   |   |   |   |--- HumidityRatio >  0.00\n|   |   |   |   |   |--- class: 1\n|   |   |   |--- CO2 >  893.12\n|   |   |   |   |--- Temperature <= 22.64\n|   |   |   |   |   |--- class: 1\n|   |   |   |   |--- Temperature >  22.64\n|   |   |   |   |   |--- class: 0\n"
+  },
+  "scaling_experiment": {
+    "k": 15,
+    "training_means": {
+      "Temperature": 20.619084,
+      "Humidity": 25.731507,
+      "Light": 119.519375,
+      "CO2": 606.546243,
+      "HumidityRatio": 0.003863
+    },
+    "training_stds": {
+      "Temperature": 1.016854,
+      "Humidity": 5.530871,
+      "Light": 194.743846,
+      "CO2": 314.301576,
+      "HumidityRatio": 0.000852
+    },
+    "unscaled_ranges": {
+      "Temperature": {
+        "min": 19.0,
+        "max": 23.18,
+        "span": 4.18
+      },
+      "Humidity": {
+        "min": 16.745,
+        "max": 39.1175,
+        "span": 22.3725
+      },
+      "Light": {
+        "min": 0.0,
+        "max": 1546.333333,
+        "span": 1546.333333
+      },
+      "CO2": {
+        "min": 412.75,
+        "max": 2028.5,
+        "span": 1615.75
+      },
+      "HumidityRatio": {
+        "min": 0.002674,
+        "max": 0.006476,
+        "span": 0.003802
+      }
+    },
+    "scaled_ranges": {
+      "Temperature": {
+        "min": -1.5922,
+        "max": 2.5185,
+        "span": 4.1107
+      },
+      "Humidity": {
+        "min": -1.6248,
+        "max": 2.4202,
+        "span": 4.045
+      },
+      "Light": {
+        "min": -0.6137,
+        "max": 7.3266,
+        "span": 7.9403
+      },
+      "CO2": {
+        "min": -0.6166,
+        "max": 4.5242,
+        "span": 5.1408
+      },
+      "HumidityRatio": {
+        "min": -1.3944,
+        "max": 3.0665,
+        "span": 4.4608
+      }
+    },
+    "distance_example": {
+      "occupied_sample": {
+        "Temperature": 23.18,
+        "Humidity": 27.272,
+        "Light": 426.0,
+        "CO2": 721.25,
+        "HumidityRatio": 0.004793
+      },
+      "unoccupied_sample": {
+        "Temperature": 23.0,
+        "Humidity": 27.2,
+        "Light": 0.0,
+        "CO2": 681.5,
+        "HumidityRatio": 0.004728
+      },
+      "unscaled_euclidean_distance": 427.8506,
+      "unscaled_sq_contribution_pct": {
+        "Temperature": 0.0,
+        "Humidity": 0.0,
+        "Light": 99.1368,
+        "CO2": 0.8632,
+        "HumidityRatio": 0.0
+      },
+      "scaled_euclidean_distance": 2.1996,
+      "scaled_sq_contribution_pct": {
+        "Temperature": 0.6476,
+        "Humidity": 0.0035,
+        "Light": 98.8984,
+        "CO2": 0.3306,
+        "HumidityRatio": 0.1199
+      }
+    },
+    "test1_unscaled": {
+      "accuracy": 0.9696,
+      "precision": 0.9495,
+      "recall": 0.9681,
+      "f1_score": 0.9587,
+      "specificity": 0.9705,
+      "fpr": 0.0295,
+      "fnr": 0.0319,
+      "roc_auc": null,
+      "roc_curve": null,
+      "confusion_matrix": {
+        "tn": 1643,
+        "fp": 50,
+        "fn": 31,
+        "tp": 941
+      },
+      "train_time_ms": 0.0,
+      "predict_time_ms": 0.0
+    },
+    "test1_scaled": {
+      "accuracy": 0.9381,
+      "precision": 0.9676,
+      "recall": 0.8591,
+      "f1_score": 0.9101,
+      "specificity": 0.9835,
+      "fpr": 0.0165,
+      "fnr": 0.1409,
+      "roc_auc": null,
+      "roc_curve": null,
+      "confusion_matrix": {
+        "tn": 1665,
+        "fp": 28,
+        "fn": 137,
+        "tp": 835
+      },
+      "train_time_ms": 0.0,
+      "predict_time_ms": 0.0
+    }
+  },
+  "sensor_ablation": [
+    {
+      "experiment": "All 5 Features",
+      "features": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio"
+      ],
+      "accuracy": 0.9786,
+      "precision": 0.9472,
+      "recall": 0.9969,
+      "f1_score": 0.9714,
+      "roc_auc": 0.9921
+    },
+    {
+      "experiment": "Without Light",
+      "features": [
+        "Temperature",
+        "Humidity",
+        "CO2",
+        "HumidityRatio"
+      ],
+      "accuracy": 0.8826,
+      "precision": 0.869,
+      "recall": 0.7984,
+      "f1_score": 0.8322,
+      "roc_auc": 0.9451
+    },
+    {
+      "experiment": "Without CO2",
+      "features": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "HumidityRatio"
+      ],
+      "accuracy": 0.9786,
+      "precision": 0.9472,
+      "recall": 0.9969,
+      "f1_score": 0.9714,
+      "roc_auc": 0.9917
+    },
+    {
+      "experiment": "Temp & Humidity Only",
+      "features": [
+        "Temperature",
+        "Humidity",
+        "HumidityRatio"
+      ],
+      "accuracy": 0.8612,
+      "precision": 0.8428,
+      "recall": 0.7613,
+      "f1_score": 0.8,
+      "roc_auc": 0.9004
+    }
+  ],
+  "threshold_analysis": [
+    {
+      "threshold": 0.2,
+      "accuracy": 0.9405,
+      "precision": 0.883,
+      "recall": 0.9626,
+      "f1_score": 0.9211,
+      "fnr": 0.0374,
+      "fpr": 0.072
+    },
+    {
+      "threshold": 0.3,
+      "accuracy": 0.9466,
+      "precision": 0.91,
+      "recall": 0.9456,
+      "f1_score": 0.9274,
+      "fnr": 0.0544,
+      "fpr": 0.0528
+    },
+    {
+      "threshold": 0.4,
+      "accuracy": 0.949,
+      "precision": 0.9272,
+      "recall": 0.932,
+      "f1_score": 0.9296,
+      "fnr": 0.068,
+      "fpr": 0.0413
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 0.9503,
+      "precision": 0.944,
+      "recall": 0.9167,
+      "f1_score": 0.9301,
+      "fnr": 0.0833,
+      "fpr": 0.0307
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.9417,
+      "precision": 0.959,
+      "recall": 0.8759,
+      "f1_score": 0.9156,
+      "fnr": 0.1241,
+      "fpr": 0.0211
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 0.9392,
+      "precision": 0.9639,
+      "recall": 0.8639,
+      "f1_score": 0.9112,
+      "fnr": 0.1361,
+      "fpr": 0.0183
+    },
+    {
+      "threshold": 0.8,
+      "accuracy": 0.9417,
+      "precision": 0.9824,
+      "recall": 0.8537,
+      "f1_score": 0.9136,
+      "fnr": 0.1463,
+      "fpr": 0.0086
+    }
+  ],
+  "metadata": {
+    "selected_deployment_model": "logistic_regression",
+    "feature_columns": [
+      "Temperature",
+      "Humidity",
+      "Light",
+      "CO2",
+      "HumidityRatio"
+    ],
+    "training_bounds": {
+      "Temperature": {
+        "min": 19.0,
+        "max": 23.18,
+        "mean": 20.61908364034549,
+        "std": 1.0168539980465574,
+        "p01": 19.2,
+        "p99": 23.0
+      },
+      "Humidity": {
+        "min": 16.745,
+        "max": 39.1175,
+        "mean": 25.731507286421873,
+        "std": 5.5308713593497485,
+        "p01": 17.1855,
+        "p99": 38.6175
+      },
+      "Light": {
+        "min": 0.0,
+        "max": 1546.33333333333,
+        "mean": 119.5193745138974,
+        "std": 194.74384595148763,
+        "p01": 0.0,
+        "p99": 545.645
+      },
+      "CO2": {
+        "min": 412.75,
+        "max": 2028.5,
+        "mean": 606.5462431945639,
+        "std": 314.30157622237306,
+        "p01": 421.0,
+        "p99": 1950.75
+      },
+      "HumidityRatio": {
+        "min": 0.002674126913904,
+        "max": 0.0064760132367102,
+        "mean": 0.003862506678320315,
+        "std": 0.0008522789623220724,
+        "p01": 0.0026962878914887,
+        "p99": 0.006372785577128799
+      }
+    },
+    "hyperparameters": {
+      "logistic_regression": {
+        "C": 0.1,
+        "max_iter": 1000,
+        "scaler": "StandardScaler"
+      },
+      "knn_unscaled": {
+        "n_neighbors": 15,
+        "metric": "euclidean",
+        "scaler": null
+      },
+      "knn_scaled": {
+        "n_neighbors": 15,
+        "metric": "euclidean",
+        "scaler": "StandardScaler"
+      },
+      "decision_tree": {
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "criterion": "gini"
+      }
+    },
+    "tuning_cv": {
+      "best_k": 15,
+      "knn_cv_curve": [
+        {
+          "k": 3,
+          "cv_f1": 0.6099
+        },
+        {
+          "k": 5,
+          "cv_f1": 0.6537
+        },
+        {
+          "k": 7,
+          "cv_f1": 0.6613
+        },
+        {
+          "k": 9,
+          "cv_f1": 0.6605
+        },
+        {
+          "k": 11,
+          "cv_f1": 0.6605
+        },
+        {
+          "k": 15,
+          "cv_f1": 0.6657
+        }
+      ],
+      "best_c": 0.1,
+      "lr_cv_curve": [
+        {
+          "C": 0.01,
+          "cv_f1": 0.7141
+        },
+        {
+          "C": 0.1,
+          "cv_f1": 0.7767
+        },
+        {
+          "C": 1.0,
+          "cv_f1": 0.6298
+        },
+        {
+          "C": 10.0,
+          "cv_f1": 0.611
+        }
+      ],
+      "best_dt_params": {
+        "max_depth": 5,
+        "min_samples_leaf": 10
+      },
+      "dt_cv_curve": [
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 5,
+          "cv_f1": 0.5595
+        },
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 10,
+          "cv_f1": 0.6986
+        },
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 20,
+          "cv_f1": 0.6982
+        },
+        {
+          "max_depth": 4,
+          "min_samples_leaf": 5,
+          "cv_f1": 0.5595
+        },
+        {
+          "max_depth": 4,
+          "min_samples_leaf": 10,
+          "cv_f1": 0.6986
+        },
+        {
+          "max_depth": 4,
+          "min_samples_leaf": 20,
+          "cv_f1": 0.6982
+        },
+        {
+          "max_depth": 5,
+          "min_samples_leaf": 5,
+          "cv_f1": 0.5978
+        },
+        {
+          "max_depth": 5,
+          "min_samples_leaf": 10,
+          "cv_f1": 0.706
+        },
+        {
+          "max_depth": 5,
+          "min_samples_leaf": 20,
+          "cv_f1": 0.6982
+        },
+        {
+          "max_depth": 6,
+          "min_samples_leaf": 5,
+          "cv_f1": 0.5976
+        },
+        {
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "cv_f1": 0.706
+        },
+        {
+          "max_depth": 6,
+          "min_samples_leaf": 20,
+          "cv_f1": 0.6982
+        }
+      ]
+    },
+    "dt_scaling_invariance": {
+      "unscaled_test1_accuracy": 0.7966,
+      "scaled_test1_accuracy": 0.7966,
+      "identical_predictions": true
+    },
+    "reflex_agent_thresholds": {
+      "light_lux": 350.0,
+      "co2_ppm": 750.0
+    },
+    "dataset_rows": {
+      "train": 8143,
+      "test1": 2665,
+      "test2": 9752
+    }
+  }
+}
