@@ -60,7 +60,7 @@ export interface SimulationSample {
 }
 
 export const api = {
-  health: () => request<any>('/health'),
+  health: () => request<any>('/api/health'),
   datasetSummary: () => request<any>('/api/dataset/summary'),
   analyticsOverview: () => request<any>('/api/analytics/overview'),
   analyticsTimeseries: (split: 'train' | 'test1' | 'test2') =>
