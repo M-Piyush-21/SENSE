@@ -1,10 +1,9 @@
-.PHONY: setup train notebooks test backend frontend build
+.PHONY: setup train notebooks test run
 
 setup:
 	python3 -m venv .venv
 	.venv/bin/pip install --upgrade pip
-	.venv/bin/pip install -r backend/requirements.txt
-	cd frontend && npm install
+	.venv/bin/pip install -r requirements.txt
 
 train:
 	.venv/bin/python -m ml.eda
@@ -16,12 +15,5 @@ notebooks:
 test:
 	.venv/bin/pytest -v
 
-backend:
-	.venv/bin/uvicorn backend.app.main:app --reload --port 8000
-
-frontend:
-	cd frontend && npm run dev
-
-build:
-	cd frontend && npm run build
-
+run:
+	.venv/bin/streamlit run streamlit_app.py

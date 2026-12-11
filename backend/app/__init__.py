@@ -1,2 +1,0 @@
-"""SENSE FastAPI backend package."""
-

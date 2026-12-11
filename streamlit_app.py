@@ -13,16 +13,16 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from backend.app.schemas import (
+from ml.analytics_service import AnalyticsService
+from ml.controller_service import evaluate_controller_state
+from ml.energy_service import calculate_energy_savings
+from ml.model_service import ModelRegistry
+from ml.schemas import (
     ControllerStateInput,
     EnergyAssumptionsInput,
     SensorReadingInput,
     VerifiedFeedbackInput,
 )
-from backend.app.services.analytics_service import AnalyticsService
-from backend.app.services.controller_service import evaluate_controller_state
-from backend.app.services.energy_service import calculate_energy_savings
-from backend.app.services.model_service import ModelRegistry
 from ml.config import ARTIFACTS_DIR, CHARTS_DIR, DATASET_ATTRIBUTION
 from ml.eda import run_eda
 from ml.train_and_evaluate import run_training_and_evaluation

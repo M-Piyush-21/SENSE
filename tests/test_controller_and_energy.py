@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import joblib
 
-from backend.app.schemas import ControllerStateInput, EnergyAssumptionsInput
-from backend.app.services.controller_service import evaluate_controller_state
-from backend.app.services.energy_service import calculate_energy_savings
+from ml.schemas import ControllerStateInput, EnergyAssumptionsInput
+from ml.controller_service import evaluate_controller_state
+from ml.energy_service import calculate_energy_savings
 from ml.config import MODELS_DIR
 
 

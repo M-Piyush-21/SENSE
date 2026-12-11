@@ -3,7 +3,9 @@
 > **Understand spaces. Not identities.**  
 > B.Tech CSE Semester VII Case Study (Foundations of AI, ML & DS + ML Model Building)
 
-SENSE is a complete, end-to-end Machine Learning and Full-Stack application that detects classroom occupancy from environmental sensors (`Temperature`, `Humidity`, `Light`, `CO2`, `HumidityRatio`) without cameras, microphones, or personal identification, and simulates intelligent lighting/HVAC control and energy savings.
+**Live App:** https://m5ik3v4edzz278dcn3zkee.streamlit.app/
+
+SENSE is a standalone **Streamlit** + **Machine Learning** application that detects classroom occupancy from environmental sensors (`Temperature`, `Humidity`, `Light`, `CO2`, `HumidityRatio`) without cameras, microphones, or personal identification, and simulates intelligent lighting/HVAC control and energy savings.
 
 ## Dataset Attribution & Proxy Note
 - **Dataset:** Candanedo, L. (2016). *Occupancy Detection*. UCI Machine Learning Repository. https://doi.org/10.24432/C5X01N (CC BY 4.0)
@@ -12,48 +14,33 @@ SENSE is a complete, end-to-end Machine Learning and Full-Stack application that
 
 ## Quick Start
 
-### 1. Python Environment & ML Pipeline
+### 1. Install Dependencies
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r backend/requirements.txt
+pip install -r requirements.txt
+```
 
-# Reproduce EDA, model training, evaluation, and executed notebooks
+### 2. Run the Streamlit App Locally
+```bash
+streamlit run streamlit_app.py
+```
+
+### 3. Reproduce ML Training, Notebooks & Tests
+```bash
 python -m ml.eda
 python -m ml.train_and_evaluate
 python -m ml.generate_notebooks
-```
-
-### 2. Run Automated Tests
-```bash
 pytest -v
 ```
 
-### 3. Start Backend & Frontend
-Terminal 1 (FastAPI Backend on `http://localhost:8000`, Swagger docs at `http://localhost:8000/docs`):
-```bash
-uvicorn backend.app.main:app --reload --port 8000
-```
-
-Terminal 2 (React Frontend on `http://localhost:5173`):
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Or run both together on macOS/Linux:
-```bash
-./start.sh
-```
-
 ## Project Structure
+- `streamlit_app.py` — 8-page Streamlit dashboard (Overview, Live Prediction, Sensor Analytics, Model Intelligence, Agent Lab, Energy Intelligence, Privacy & Ethics, Project Information)
+- `requirements.txt` — Python dependencies for local & Streamlit Cloud deployment
+- `.streamlit/config.toml` — Streamlit theme and headless server config
 - `occupancy+detection/` — Original raw UCI dataset files (untouched)
-- `ml/` — Reproducible preprocessing, EDA, AI agents, training/evaluation, notebook builder
-- `backend/` — FastAPI application, Pydantic schemas, controller & energy services
-- `frontend/` — React + TypeScript + Vite + Tailwind CSS + Recharts + Lucide dashboard (8 pages)
+- `ml/` — Preprocessing, EDA, AI agents, training/evaluation, controller, energy estimator, schemas, and notebook generator
 - `notebooks/` — Executed Jupyter notebooks (`01_eda_occupancy_detection.ipynb`, `02_model_building_and_evaluation.ipynb`)
 - `artifacts/` — Saved Joblib pipelines, JSON metrics, EDA analytics, and Matplotlib charts
-- `tests/` — Pytest unit and API integration tests (14 tests)
-- `docs/` — Agent Design Note, Privacy Policy Draft, Project Report, and 42 Viva Q&As
-
+- `tests/` — Pytest + Streamlit AppTest suite
+- `docs/` — Agent Design Note, Privacy Policy Draft, Project Report, Complete Study & Viva Guide
