@@ -26,11 +26,10 @@ pip install -r requirements.txt
 streamlit run streamlit_app.py
 ```
 
-### 3. Reproduce ML Training, Notebooks & Tests
+### 3. Reproduce ML Training & Tests
 ```bash
 python -m ml.eda
 python -m ml.train_and_evaluate
-python -m ml.generate_notebooks
 pytest -v
 ```
 
